@@ -14,12 +14,12 @@
   a { color: #1c1c1c; text-underline-offset: 3px; }
   footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid #e6e6e6; font-size: 14px; color: #6e6e6e; }
 
-  dl { display: grid; grid-template-columns: 130px 1fr; gap: 6px 16px; margin: 0 0 32px; }
+  dl { display: grid; grid-template-columns: 130px 1fr; gap: 6px 16px; margin: 0 0 24px; }
   dt { color: #6e6e6e; }
   dd { margin: 0; }
-  .doc { border: 1px solid #e6e6e6; background: #fafafa; }
-  .doc object { display: block; width: 100%; height: 75vh; min-height: 420px; }
-  .fallback { padding: 24px; margin: 0; }
+  .about { margin: 0 0 32px; max-width: 620px; }
+  .doc { margin: 32px 0 0; border: 1px solid #e6e6e6; }
+  .doc img { display: block; width: 100%; height: auto; }
   .actions { margin: 16px 0 0; font-size: 15px; }
   @media (max-width: 520px) { dl { grid-template-columns: 1fr; gap: 0; } dd { margin-bottom: 10px; } }
 </style>
@@ -34,11 +34,9 @@
     <dt>Date</dt><dd>27 October 2022</dd>
     <dt>Format</dt><dd>Half-day workshop</dd>
   </dl>
-  <div class="doc">
-    <object data="Conflict%20Certificate%20Beau.pdf" type="application/pdf" aria-label="Constructive Conflict Resolution Workshop certificate (PDF)">
-      <p class="fallback">This browser can’t show the PDF inline. <a href="Conflict%20Certificate%20Beau.pdf">Open the certificate (PDF)</a>.</p>
-    </object>
-  </div>
+  <figure class="doc">
+    <a href="Conflict%20Certificate%20Beau.pdf"><img src="conflict-resolution.jpg" width="1500" height="1125" alt="Constructive Conflict Resolution Workshop certificate awarded to Beau Hesse"></a>
+  </figure>
   <p class="actions"><a href="Conflict%20Certificate%20Beau.pdf">Open or download the PDF</a></p>
   <footer><a href="./">All certificates</a></footer>
 </main>
